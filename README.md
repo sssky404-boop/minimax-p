@@ -28,16 +28,16 @@
 朋友可以在 Codex 里让 Codex 执行：
 
 ```text
-从 GitHub 安装这个 skill：https://github.com/YOUR_NAME/YOUR_REPO/tree/main/skills/minimax-spoken-video-prompt
+从 GitHub 安装这个 skill：https://github.com/sssky404-boop/minimax-p/tree/main/skills/minimax-spoken-video-prompt
 ```
 
 或者使用 skill-installer 脚本：
 
 ```bash
-python scripts/install-skill-from-github.py --repo YOUR_NAME/YOUR_REPO --path skills/minimax-spoken-video-prompt
+python scripts/install-skill-from-github.py --repo sssky404-boop/minimax-p --path skills/minimax-spoken-video-prompt
 ```
 
-把 `YOUR_NAME/YOUR_REPO` 换成实际 GitHub 仓库名。
+如果仓库不是 main 分支，可以在安装时额外指定对应分支。
 
 ## 调用示例
 
